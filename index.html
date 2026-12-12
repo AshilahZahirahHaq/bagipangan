@@ -1,0 +1,520 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BagiPangan — Berbagi Makanan Berlebih untuk Warga Sekitar</title>
+    <meta
+      name="description"
+      content="Aplikasi berbagi makanan berlebih untuk warga sekitar agar makanan layak santap tidak terbuang dan porsi terselamatkan."
+    />
+    <meta property="og:title" content="BagiPangan" />
+    <meta
+      property="og:description"
+      content="Aplikasi berbagi makanan berlebih untuk warga sekitar agar makanan layak santap tidak terbuang dan porsi terselamatkan."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..600;1,9..40,400..600&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/index.css" />
+  </head>
+  <body class="min-h-screen bg-[#f6f9f6] text-[#142218] selection:bg-emerald-100 selection:text-emerald-950">
+    <!-- Top Bar Contract: 3 zones (wordmark, 4 links, 1 primary CTA) -->
+    <header class="sticky top-0 z-30 border-b border-[#e0e8e0] bg-[#f6f9f6]/95 backdrop-blur-md">
+      <div class="mx-auto flex h-14 max-w-6xl items-center justify-between gap-8 px-4 sm:px-6 lg:px-8">
+        <a
+          href="#beranda"
+          class="font-display text-lg font-bold tracking-tight text-emerald-900 whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-700 focus-visible:ring-offset-2 rounded-md"
+        >
+          BagiPangan
+        </a>
+
+        <nav
+          aria-label="Navigasi utama"
+          class="hidden md:flex items-center gap-6 text-sm font-medium text-[#47594b]"
+        >
+          <a
+            href="#beranda"
+            class="whitespace-nowrap shrink-0 hover:text-emerald-900 hover:underline underline-offset-4 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-700 rounded-sm"
+          >
+            Beranda
+          </a>
+          <a
+            href="#daftar-makanan"
+            class="whitespace-nowrap shrink-0 hover:text-emerald-900 hover:underline underline-offset-4 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-700 rounded-sm"
+          >
+            Daftar Makanan
+          </a>
+          <a
+            href="#form-posting"
+            class="whitespace-nowrap shrink-0 hover:text-emerald-900 hover:underline underline-offset-4 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-700 rounded-sm"
+          >
+            Bagikan
+          </a>
+          <a
+            href="#cara-kerja"
+            class="whitespace-nowrap shrink-0 hover:text-emerald-900 hover:underline underline-offset-4 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-700 rounded-sm"
+          >
+            Cara Kerja
+          </a>
+        </nav>
+
+        <div class="shrink-0">
+          <a
+            href="#form-posting"
+            id="header-cta"
+            class="inline-flex min-h-[40px] items-center justify-center rounded-lg bg-emerald-700 px-4 py-2 text-sm font-medium text-white transition-colors duration-150 hover:bg-emerald-800 active:scale-[0.99] whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-700 focus-visible:ring-offset-2"
+          >
+            Bagikan Makanan
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="beranda" class="mx-auto max-w-6xl px-4 pb-16 pt-6 sm:px-6 sm:pt-10 lg:px-8">
+      <!-- Hero Split Section -->
+      <section aria-labelledby="hero-heading" class="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-stretch">
+        <div class="flex flex-col justify-between lg:col-span-7 py-2">
+          <div>
+            <p class="text-sm font-medium text-emerald-800">
+              Gerakan berbagi pangan antarwarga
+            </p>
+            <h1
+              id="hero-heading"
+              class="headline-balance mt-3 font-display text-3xl font-bold tracking-tight text-[#142218] sm:text-4xl lg:text-[2.75rem] lg:leading-[1.15]"
+            >
+              Selamatkan makanan berlebih, bagikan hangat untuk tetangga sekitar.
+            </h1>
+            <p class="mt-4 max-w-2xl text-base leading-relaxed text-[#47594b]">
+              Punya makanan acara yang masih layak santap atau masakan rumah berlebih? Posting sekarang agar warga terdekat bisa mengklaim dan mengambilnya sebelum melewati batas waktu konsumsi.
+            </p>
+          </div>
+
+          <div class="mt-7 flex flex-wrap items-center gap-3">
+            <a
+              href="#daftar-makanan"
+              class="inline-flex min-h-[44px] items-center justify-center rounded-lg bg-emerald-700 px-5 py-2.5 text-sm font-medium text-white transition-colors duration-150 hover:bg-emerald-800 whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-700 focus-visible:ring-offset-2"
+            >
+              Lihat Makanan Tersedia
+            </a>
+            <a
+              href="#form-posting"
+              id="hero-post-btn"
+              class="inline-flex min-h-[44px] items-center justify-center rounded-lg border border-[#cad8ca] bg-white px-5 py-2.5 text-sm font-medium text-[#142218] transition-colors duration-150 hover:bg-[#eef4ee] whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-700 focus-visible:ring-offset-2"
+            >
+              Posting Makanan Berlebih
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5">
+          <div class="relative h-60 w-full overflow-hidden rounded-2xl border border-[#dce6dc] bg-[#e5efe5] sm:h-72 lg:h-full lg:min-h-[300px]">
+            <div
+              id="hero-img-fallback"
+              class="flex h-full w-full flex-col items-center justify-center p-6 text-center text-emerald-900"
+            >
+              <svg class="h-10 w-10 text-emerald-700" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 3c-4.5 3-7 7-7 11a7 7 0 0014 0c0-4-2.5-8-7-11z" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 10v11m0-7l3-2m-3 4l-3-2" />
+              </svg>
+              <p class="mt-2 text-sm font-medium">Makanan Segar Warga Sekitar</p>
+            </div>
+            <img
+              src="/src/assets/images/hero_bagipangan_community_1797058949038.jpg"
+              alt="Hidangan masakan rumah Indonesia dalam wadah rapi di atas meja kayu untuk dibagikan kepada warga sekitar"
+              referrerpolicy="no-referrer"
+              class="absolute inset-0 h-full w-full object-cover"
+              onerror="this.style.display='none'"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- Impact Metrics Strip (Directly adjacent below Hero) -->
+      <section aria-label="Ringkasan dampak penyelamatan pangan" class="mt-8 grid grid-cols-1 gap-4 border-y border-[#dfe7df] bg-white px-5 py-5 rounded-2xl sm:grid-cols-3 sm:gap-6 sm:px-7">
+        <div class="flex flex-col justify-between">
+          <span class="text-sm font-medium text-[#47594b]">Total Porsi Terselamatkan</span>
+          <div class="mt-1.5 flex items-baseline gap-2">
+            <span
+              id="stat-saved-portions"
+              class="font-display text-3xl font-bold tracking-tight text-emerald-800 tabular-nums sm:text-4xl"
+            >
+              0
+            </span>
+            <span class="text-sm font-medium text-emerald-800">porsi</span>
+          </div>
+          <p class="mt-1 text-xs text-[#5d6f61]">Akumulasi porsi yang sudah diklaim warga</p>
+        </div>
+
+        <div class="flex flex-col justify-between border-t border-[#ebf0eb] pt-4 sm:border-l sm:border-t-0 sm:pl-6 sm:pt-0">
+          <span class="text-sm font-medium text-[#47594b]">Porsi Siap Diambil</span>
+          <div class="mt-1.5 flex items-baseline gap-2">
+            <span
+              id="stat-available-portions"
+              class="font-display text-3xl font-bold tracking-tight text-[#142218] tabular-nums sm:text-4xl"
+            >
+              0
+            </span>
+            <span class="text-sm font-medium text-[#47594b]">porsi</span>
+          </div>
+          <p class="mt-1 text-xs text-[#5d6f61]">Masih dalam batas waktu konsumsi aman</p>
+        </div>
+
+        <div class="flex flex-col justify-between border-t border-[#ebf0eb] pt-4 sm:border-l sm:border-t-0 sm:pl-6 sm:pt-0">
+          <span class="text-sm font-medium text-[#47594b]">Hidangan Tersedia</span>
+          <div class="mt-1.5 flex items-baseline gap-2">
+            <span
+              id="stat-available-count"
+              class="font-display text-3xl font-bold tracking-tight text-[#142218] tabular-nums sm:text-4xl"
+            >
+              0
+            </span>
+            <span class="text-sm font-medium text-[#47594b]">paket</span>
+          </div>
+          <p class="mt-1 text-xs text-[#5d6f61]">Siap diambil di lingkungan sekitar</p>
+        </div>
+      </section>
+
+      <!-- Main Workspace: Daftar Makanan + Form Posting -->
+      <section class="mt-10 grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-start">
+        <!-- Daftar Makanan Column -->
+        <div id="daftar-makanan" class="scroll-mt-20 lg:col-span-7">
+          <div class="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+            <div>
+              <h2 class="font-display text-2xl font-bold tracking-tight text-[#142218]">
+                Daftar Makanan Sekitar
+              </h2>
+              <p class="mt-1 text-sm text-[#47594b]">
+                Pilih makanan berstatus Tersedia dan klaim untuk mendapatkan kode pengambilan.
+              </p>
+            </div>
+          </div>
+
+          <!-- Search & Status Filters -->
+          <div class="mt-5 flex flex-col gap-3">
+            <div class="relative">
+              <label for="search-input" class="sr-only">Cari makanan atau alamat pengambilan</label>
+              <svg
+                class="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-[#5d6f61]"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                aria-hidden="true"
+              >
+                <circle cx="11" cy="11" r="8" />
+                <path stroke-linecap="round" d="m21 21-4.35-4.35" />
+              </svg>
+              <input
+                id="search-input"
+                type="search"
+                placeholder="Cari nama makanan atau alamat pengambilan..."
+                class="min-h-[44px] w-full rounded-xl border border-[#d6e0d6] bg-white pl-10 pr-4 text-sm text-[#142218] placeholder-[#6b7d6f] transition-colors focus:border-emerald-700 focus:outline-none focus:ring-2 focus:ring-emerald-700/20"
+              />
+            </div>
+
+            <div
+              id="filter-tabs"
+              role="tablist"
+              aria-label="Filter status makanan"
+              class="grid grid-cols-2 gap-1.5 rounded-xl bg-[#e8efe8] p-1 sm:flex sm:items-center"
+            >
+              <button
+                type="button"
+                role="tab"
+                data-filter="all"
+                aria-selected="true"
+                class="filter-tab min-h-[40px] flex-1 rounded-lg bg-white px-3 py-2 text-xs font-semibold text-[#142218] shadow-xs transition-colors whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-700"
+              >
+                Semua (<span data-count="all" class="tabular-nums">0</span>)
+              </button>
+              <button
+                type="button"
+                role="tab"
+                data-filter="available"
+                aria-selected="false"
+                class="filter-tab min-h-[40px] flex-1 rounded-lg px-3 py-2 text-xs font-medium text-[#47594b] transition-colors hover:text-[#142218] whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-700"
+              >
+                Tersedia (<span data-count="available" class="tabular-nums">0</span>)
+              </button>
+              <button
+                type="button"
+                role="tab"
+                data-filter="claimed"
+                aria-selected="false"
+                class="filter-tab min-h-[40px] flex-1 rounded-lg px-3 py-2 text-xs font-medium text-[#47594b] transition-colors hover:text-[#142218] whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-700"
+              >
+                Diklaim (<span data-count="claimed" class="tabular-nums">0</span>)
+              </button>
+              <button
+                type="button"
+                role="tab"
+                data-filter="expired"
+                aria-selected="false"
+                class="filter-tab min-h-[40px] flex-1 rounded-lg px-3 py-2 text-xs font-medium text-[#47594b] transition-colors hover:text-[#142218] whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-700"
+              >
+                Kedaluwarsa (<span data-count="expired" class="tabular-nums">0</span>)
+              </button>
+            </div>
+          </div>
+
+          <!-- Food Cards List -->
+          <div id="food-list" class="mt-5 grid grid-cols-1 gap-4" aria-live="polite"></div>
+        </div>
+
+        <!-- Form Posting Column -->
+        <aside id="form-posting" class="scroll-mt-20 lg:col-span-5 lg:sticky lg:top-20">
+          <div class="rounded-2xl border border-[#dce6dc] bg-white p-5 sm:p-6">
+            <h2 class="font-display text-xl font-bold tracking-tight text-[#142218]">
+              Bagikan Makanan Berlebih
+            </h2>
+            <p class="mt-1 text-sm text-[#47594b]">
+              Isi rincian hidangan yang masih layak santap agar warga sekitar dapat segera mengambilnya.
+            </p>
+
+            <form id="post-form" class="mt-5 space-y-4" novalidate>
+              <div>
+                <label for="food-name" class="block text-sm font-medium text-[#142218]">
+                  Nama Makanan <span class="text-emerald-700" aria-hidden="true">*</span>
+                </label>
+                <input
+                  id="food-name"
+                  name="name"
+                  type="text"
+                  required
+                  maxlength="80"
+                  placeholder="Contoh: Nasi Goreng Kampung & Telur Dadar"
+                  class="mt-1.5 min-h-[44px] w-full rounded-xl border border-[#d6e0d6] bg-[#fafcfa] px-3.5 py-2.5 text-sm text-[#142218] placeholder-[#748778] transition-colors focus:border-emerald-700 focus:bg-white focus:outline-none focus:ring-2 focus:ring-emerald-700/20"
+                />
+              </div>
+
+              <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
+                <div>
+                  <label for="food-portions" class="block text-sm font-medium text-[#142218]">
+                    Jumlah Porsi <span class="text-emerald-700" aria-hidden="true">*</span>
+                  </label>
+                  <input
+                    id="food-portions"
+                    name="portions"
+                    type="number"
+                    min="1"
+                    max="500"
+                    required
+                    placeholder="Contoh: 5"
+                    class="mt-1.5 min-h-[44px] w-full rounded-xl border border-[#d6e0d6] bg-[#fafcfa] px-3.5 py-2.5 text-sm text-[#142218] tabular-nums placeholder-[#748778] transition-colors focus:border-emerald-700 focus:bg-white focus:outline-none focus:ring-2 focus:ring-emerald-700/20"
+                  />
+                </div>
+
+                <div>
+                  <label for="food-contact" class="block text-sm font-medium text-[#142218]">
+                    Kontak (HP / WA) <span class="text-emerald-700" aria-hidden="true">*</span>
+                  </label>
+                  <input
+                    id="food-contact"
+                    name="contact"
+                    type="text"
+                    required
+                    maxlength="60"
+                    placeholder="Contoh: 0812-3456-7890 (Ibu Sari)"
+                    class="mt-1.5 min-h-[44px] w-full rounded-xl border border-[#d6e0d6] bg-[#fafcfa] px-3.5 py-2.5 text-sm text-[#142218] placeholder-[#748778] transition-colors focus:border-emerald-700 focus:bg-white focus:outline-none focus:ring-2 focus:ring-emerald-700/20"
+                  />
+                </div>
+              </div>
+
+              <div>
+                <label for="food-address" class="block text-sm font-medium text-[#142218]">
+                  Alamat Pengambilan <span class="text-emerald-700" aria-hidden="true">*</span>
+                </label>
+                <textarea
+                  id="food-address"
+                  name="address"
+                  rows="2"
+                  required
+                  maxlength="180"
+                  placeholder="Contoh: Jl. Melati No. 14, RT 03/RW 02, pagar hijau"
+                  class="mt-1.5 w-full rounded-xl border border-[#d6e0d6] bg-[#fafcfa] px-3.5 py-2.5 text-sm text-[#142218] placeholder-[#748778] transition-colors focus:border-emerald-700 focus:bg-white focus:outline-none focus:ring-2 focus:ring-emerald-700/20"
+                ></textarea>
+              </div>
+
+              <div>
+                <label for="food-expiry" class="block text-sm font-medium text-[#142218]">
+                  Batas Waktu Konsumsi <span class="text-emerald-700" aria-hidden="true">*</span>
+                </label>
+                <input
+                  id="food-expiry"
+                  name="expiresAt"
+                  type="datetime-local"
+                  required
+                  class="mt-1.5 min-h-[44px] w-full rounded-xl border border-[#d6e0d6] bg-[#fafcfa] px-3.5 py-2.5 text-sm text-[#142218] tabular-nums transition-colors focus:border-emerald-700 focus:bg-white focus:outline-none focus:ring-2 focus:ring-emerald-700/20"
+                />
+                <p class="mt-1 text-xs text-[#5d6f61]">
+                  Status makanan otomatis berubah menjadi Kedaluwarsa setelah melewati waktu ini.
+                </p>
+              </div>
+
+              <div
+                id="form-error"
+                role="alert"
+                class="hidden rounded-xl border border-red-200 bg-red-50 px-3.5 py-2.5 text-sm text-red-800"
+              ></div>
+
+              <button
+                type="submit"
+                class="min-h-[46px] w-full rounded-xl bg-emerald-700 px-5 py-2.5 text-sm font-semibold text-white transition-colors duration-150 hover:bg-emerald-800 active:scale-[0.99] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-700 focus-visible:ring-offset-2"
+              >
+                Posting Makanan
+              </button>
+            </form>
+          </div>
+        </aside>
+      </section>
+
+      <!-- How It Works Section -->
+      <section id="cara-kerja" class="mt-14 scroll-mt-20 border-t border-[#dfe7df] pt-10">
+        <div class="max-w-2xl">
+          <h2 class="font-display text-2xl font-bold tracking-tight text-[#142218]">
+            Cara Kerja BagiPangan
+          </h2>
+          <p class="mt-1.5 text-sm text-[#47594b]">
+            Tiga langkah sederhana agar makanan berlebih cepat sampai ke tangan warga yang membutuhkan.
+          </p>
+        </div>
+
+        <div class="mt-6 grid grid-cols-1 gap-6 sm:grid-cols-3">
+          <div class="rounded-2xl border border-[#dce6dc] bg-white p-5">
+            <p class="font-mono text-xs font-semibold text-emerald-800">01</p>
+            <h3 class="mt-2 font-display text-base font-bold text-[#142218]">
+              Posting Makanan Layak Santap
+            </h3>
+            <p class="mt-1.5 text-sm leading-relaxed text-[#47594b]">
+              Catat nama hidangan, jumlah porsi, titik pengambilan, kontak, serta batas waktu aman dikonsumsi.
+            </p>
+          </div>
+
+          <div class="rounded-2xl border border-[#dce6dc] bg-white p-5">
+            <p class="font-mono text-xs font-semibold text-emerald-800">02</p>
+            <h3 class="mt-2 font-display text-base font-bold text-[#142218]">
+              Klaim &amp; Simpan Kode Pengambilan
+            </h3>
+            <p class="mt-1.5 text-sm leading-relaxed text-[#47594b]">
+              Warga menekan tombol Klaim pada kartu berstatus Tersedia untuk memperoleh kode pengambilan unik.
+            </p>
+          </div>
+
+          <div class="rounded-2xl border border-[#dce6dc] bg-white p-5">
+            <p class="font-mono text-xs font-semibold text-emerald-800">03</p>
+            <h3 class="mt-2 font-display text-base font-bold text-[#142218]">
+              Ambil Sebelum Kedaluwarsa
+            </h3>
+            <p class="mt-1.5 text-sm leading-relaxed text-[#47594b]">
+              Tunjukkan kode pengambilan kepada pemberi makanan dan jumlah porsi langsung tercatat terselamatkan.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-[#dfe7df] bg-white">
+      <div class="mx-auto flex max-w-6xl flex-col gap-3 px-4 py-6 text-sm text-[#47594b] sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8">
+        <p>BagiPangan — Berbagi makanan berlebih bersama warga sekitar.</p>
+        <div class="flex items-center gap-4">
+          <button
+            type="button"
+            id="reset-demo-btn"
+            class="min-h-[40px] rounded-lg px-3 py-1.5 text-xs font-medium text-emerald-800 underline underline-offset-4 transition-colors hover:bg-[#eef4ee] whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-700"
+          >
+            Muat Ulang Data Contoh
+          </button>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Modal Kode Pengambilan -->
+    <div
+      id="claim-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-title"
+      class="fixed inset-0 z-50 hidden items-center justify-center bg-black/50 p-4 backdrop-blur-xs"
+    >
+      <div class="w-full max-w-md rounded-2xl border border-[#dce6dc] bg-white p-6 shadow-xl">
+        <div class="flex items-start justify-between gap-4">
+          <div>
+            <p class="text-xs font-semibold text-emerald-800">Konfirmasi Pengambilan</p>
+            <h3 id="modal-title" class="mt-1 font-display text-xl font-bold text-[#142218]">
+              Makanan Berhasil Diklaim
+            </h3>
+          </div>
+          <button
+            type="button"
+            id="modal-close-x"
+            aria-label="Tutup jendela kode pengambilan"
+            class="inline-flex h-10 w-10 items-center justify-center rounded-lg text-[#47594b] transition-colors hover:bg-[#eef4ee] hover:text-[#142218] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-700"
+          >
+            <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+
+        <p id="modal-food-summary" class="mt-2 text-sm text-[#47594b]"></p>
+
+        <div class="mt-5 rounded-xl border border-emerald-200 bg-[#eff6ef] p-4 text-center">
+          <p class="text-xs font-medium text-emerald-900">Kode Pengambilan Anda</p>
+          <p
+            id="modal-claim-code"
+            class="mt-1 font-mono text-3xl font-bold tracking-wider text-emerald-900 tabular-nums"
+          >
+            BP-0000
+          </p>
+          <button
+            type="button"
+            id="modal-copy-btn"
+            class="mt-3 inline-flex min-h-[40px] items-center justify-center gap-2 rounded-lg border border-emerald-700/25 bg-white px-4 py-1.5 text-xs font-semibold text-emerald-900 transition-colors hover:bg-emerald-50 whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-700"
+          >
+            Salin Kode
+          </button>
+        </div>
+
+        <dl class="mt-5 space-y-2.5 border-t border-[#e5ede5] pt-4 text-sm">
+          <div class="flex flex-col gap-0.5">
+            <dt class="text-xs font-medium text-[#5d6f61]">Alamat Pengambilan</dt>
+            <dd id="modal-food-address" class="text-[#142218]"></dd>
+          </div>
+          <div class="flex flex-col gap-0.5">
+            <dt class="text-xs font-medium text-[#5d6f61]">Kontak Pemberi</dt>
+            <dd id="modal-food-contact" class="text-[#142218]"></dd>
+          </div>
+          <div class="flex flex-col gap-0.5">
+            <dt class="text-xs font-medium text-[#5d6f61]">Batas Waktu Konsumsi</dt>
+            <dd id="modal-food-expiry" class="text-[#142218] tabular-nums"></dd>
+          </div>
+        </dl>
+
+        <button
+          type="button"
+          id="modal-close-btn"
+          class="mt-6 min-h-[44px] w-full rounded-xl bg-emerald-700 px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-emerald-800 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-700 focus-visible:ring-offset-2"
+        >
+          Mengerti, Tutup
+        </button>
+      </div>
+    </div>
+
+    <!-- Non-intrusive Toast Notification -->
+    <div
+      id="toast"
+      role="status"
+      aria-live="polite"
+      class="pointer-events-none fixed bottom-4 left-1/2 z-50 -translate-x-1/2 translate-y-4 rounded-xl bg-[#142218] px-4 py-2.5 text-sm font-medium text-white opacity-0 shadow-lg transition-all duration-200"
+    ></div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

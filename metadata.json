@@ -1,0 +1,6 @@
+{
+  "name": "BagiPangan",
+  "description": "Aplikasi berbagi makanan berlebih untuk warga sekitar agar makanan layak santap tidak terbuang dan porsi terselamatkan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
